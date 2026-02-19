@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel EMS Reporting Tool",
+  "description": "A premium Energy Management System reporting utility for extracting operational data from Telegram-formatted operational logs into standardized XLSX and CSV formats.",
+  "requestFramePermissions": []
+}
